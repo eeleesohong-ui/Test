@@ -1,0 +1,46 @@
+{
+  "enabledPlugins": {
+    "effortless@effortless": true,
+    "effort-optimizer@mmc7676-skills": true,
+    "ionden-skills@ionden": true,
+    "wave-planning@arunprakashg-plugins": true
+  },
+  "extraKnownMarketplaces": {
+    "effortless": {
+      "source": {
+        "source": "github",
+        "repo": "HeyCubit/effortless"
+      }
+    },
+    "mmc7676-skills": {
+      "source": {
+        "source": "github",
+        "repo": "mmc7676/skills"
+      }
+    },
+    "ionden": {
+      "source": {
+        "source": "github",
+        "repo": "IonDen/skills"
+      }
+    },
+    "arunprakashg-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "ArunPrakashG/wave-planning"
+      }
+    }
+  },
+  "pluginConfigs": {
+    "effortless@effortless": {
+      "options": {
+        "judge": "haiku",
+        "effortBias": "1",
+        "effortFloor": "low",
+        "effortCeiling": "max",
+        "modelAuto": "off",
+        "helpers": "off"
+      }
+    }
+  }
+}
