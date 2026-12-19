@@ -35,7 +35,7 @@
     "effortless@effortless": {
       "options": {
         "judge": "haiku",
-        "effortBias": "1",
+        "effortBias": "2",
         "effortFloor": "low",
         "effortCeiling": "max",
         "modelAuto": "off",
