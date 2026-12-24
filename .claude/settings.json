@@ -9,7 +9,8 @@
     "product-management@synced": false,
     "operations@synced": false,
     "data@synced": false,
-    "imessage@synced": false
+    "imessage@synced": false,
+    "session-handoff@synced": false
   },
   "extraKnownMarketplaces": {
     "effortless": {
@@ -33,7 +34,9 @@
         "effortFloor": "low",
         "effortCeiling": "max",
         "modelAuto": "off",
-        "helpers": "on"
+        "helpers": "on",
+        "handoffButton": "always",
+        "handoffAfter": "continue"
       }
     }
   }
