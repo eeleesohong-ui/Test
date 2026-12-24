@@ -24,3 +24,13 @@ This repo lives in three places: GitHub, the user's Mac at `~/Claude/test`, and 
 - When the Mac is attached through Remote Control, work on its copy at `~/Claude/test`. The Mac has no git name or email set, so commit and push from the cloud copy, then pull on the Mac.
 - Standing instructions go in this file. Personal context goes in the shared memory doc, never here: this repository is public.
 - When switching between Mac and cloud partway through a task, leave a short handoff (where it stands, what was tried, what comes next) in the memory doc's "Claude Code working notes" section, without personal details beyond what that doc already allows.
+
+# Effort and subagents
+
+Effortless picks the effort for each message, and for each subagent before it starts (medium or higher). Leave both on, and don't set a fixed effort in an agent file or an Agent call unless the user asks for one.
+
+Effortless does not decide when to use a subagent. Decide that per task, without waiting to be asked:
+
+- Use subagents when the work splits into independent parts (send them together), when it means reading many files or pages for one conclusion, or when a costly judgment needs a check by someone who didn't make it.
+- Use `comparer` for prices, plans and options, `trip-planner` for travel, and `Explore` for wide searches.
+- Work inline when it is a quick answer, a few lookups, or steps that depend on each other.

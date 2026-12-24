@@ -2,8 +2,14 @@
   "enabledPlugins": {
     "effortless@effortless": true,
     "effort-optimizer@mmc7676-skills": true,
-    "ionden-skills@ionden": true,
-    "wave-planning@arunprakashg-plugins": true
+    "superpowers@synced": false,
+    "vercel@synced": false,
+    "agentic-council@synced": false,
+    "finance@synced": false,
+    "product-management@synced": false,
+    "operations@synced": false,
+    "data@synced": false,
+    "imessage@synced": false
   },
   "extraKnownMarketplaces": {
     "effortless": {
@@ -17,24 +23,12 @@
         "source": "github",
         "repo": "mmc7676/skills"
       }
-    },
-    "ionden": {
-      "source": {
-        "source": "github",
-        "repo": "IonDen/skills"
-      }
-    },
-    "arunprakashg-plugins": {
-      "source": {
-        "source": "github",
-        "repo": "ArunPrakashG/wave-planning"
-      }
     }
   },
   "pluginConfigs": {
     "effortless@effortless": {
       "options": {
-        "judge": "haiku",
+        "judge": "jev",
         "effortBias": "2",
         "effortFloor": "low",
         "effortCeiling": "max",
