@@ -28,7 +28,7 @@
   "pluginConfigs": {
     "effortless@effortless": {
       "options": {
-        "judge": "haiku",
+        "judge": "jev",
         "effortBias": "2",
         "effortFloor": "low",
         "effortCeiling": "max",
