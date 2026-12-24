@@ -34,9 +34,7 @@
         "effortFloor": "low",
         "effortCeiling": "max",
         "modelAuto": "off",
-        "helpers": "on",
-        "handoffButton": "always",
-        "handoffAfter": "continue"
+        "helpers": "on"
       }
     }
   }
